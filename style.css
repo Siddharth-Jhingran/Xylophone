@@ -1,0 +1,115 @@
+*{
+margin:0%;
+padding:0%;
+box-sizing: border-box;
+}
+html,body{
+width: 100%;
+height: 100%;
+background-color: black;
+
+}
+main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    gap: 12px;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+#aud1{
+    width: 5vw;
+    height: 70vh;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud2{
+    width: 5vw;
+    height: 65vh;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud3{
+    width: 5vw;
+    height: 60vh;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud4{
+    width: 5vw;
+    height: 55vh;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud5{
+    width: 5vw;
+    height: 50vh;
+    background-color: purple;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud6{
+    width: 5vw;
+    height: 45vh;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud7{
+    width: 5vw;
+    height: 40vh;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud8{
+    width: 5vw;
+    height: 35vh;
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud9{
+    width: 5vw;
+    height: 30vh;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
+#aud10{
+    width: 5vw;
+    height: 25vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://www.musicca.com/files/scripts/glockenspiel/samples/textures/bar-5.png);
+}
